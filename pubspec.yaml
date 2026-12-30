@@ -1,0 +1,32 @@
+name: suitmediates
+description: "Three-screen palindrome checker and user picker backed by the Reqres API."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  cached_network_image: ^4.1.2
+  dio: ^5.12.0
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  provider: ^6.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
